@@ -1,0 +1,14 @@
+[
+  {"pergunta": "Como faço para estruturar minha redação em parágrafos?", "topico_esperado": "estrutura-dissertativa"},
+  {"pergunta": "Quais competências o ENEM avalia na redação?", "topico_esperado": "competencias-enem"},
+  {"pergunta": "O que é a tese de um texto dissertativo?", "topico_esperado": "tese"},
+  {"pergunta": "Como uso repertório sociocultural sem errar?", "topico_esperado": "repertorio-sociocultural"},
+  {"pergunta": "Como monta a proposta de intervenção no final do texto?", "topico_esperado": "proposta-intervencao"},
+  {"pergunta": "Quais conectivos posso usar para dar coesão ao texto?", "topico_esperado": "coesao-textual"},
+  {"pergunta": "Coesão e coerência são a mesma coisa?", "topico_esperado": "coesao-x-coerencia"},
+  {"pergunta": "Minha redação pode zerar por qual motivo?", "topico_esperado": "nota-zero"},
+  {"pergunta": "Como monto um cronograma de estudos pra redação e outras matérias?", "topico_esperado": "cronograma-estudos"},
+  {"pergunta": "O que é a técnica pomodoro?", "topico_esperado": "tecnica-pomodoro"},
+  {"pergunta": "Qual a capital da França?", "topico_esperado": null},
+  {"pergunta": "Quanto é 25 vezes 8?", "topico_esperado": null}
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "estrutura-dissertativa",
+    "topico": "Estrutura do texto dissertativo-argumentativo",
+    "pergunta_chave": "Como estruturar uma redação dissertativo-argumentativa?",
+    "palavras_chave": ["estrutura", "dissertativa", "dissertativo", "argumentativa", "argumentativo", "paragrafos", "introducao", "desenvolvimento", "conclusao", "organizar texto"],
+    "resposta": "A redação dissertativo-argumentativa do ENEM costuma ter 4 parágrafos: (1) introdução, que contextualiza o tema e apresenta sua tese; (2) e (3) desenvolvimento, com um argumento por parágrafo sustentado por repertório sociocultural; (4) conclusão, que retoma a tese e traz a proposta de intervenção. Comece cada parágrafo com um tópico frasal que já indique a ideia central dele.",
+    "fonte": "Cartilha do Participante - Redação no Enem (INEP), adaptado"
+  },
+  {
+    "id": "competencias-enem",
+    "topico": "As 5 competências da redação do ENEM",
+    "pergunta_chave": "Quais são as competências avaliadas na redação do ENEM?",
+    "palavras_chave": ["competencias", "enem", "avaliacao", "criterios", "nota", "1000", "norma culta"],
+    "resposta": "A redação do ENEM é avaliada em 5 competências, cada uma valendo até 200 pontos (total 1000): C1 - domínio da norma culta; C2 - compreender a proposta e aplicar conceitos de várias áreas dentro do texto dissertativo-argumentativo; C3 - selecionar e organizar argumentos em defesa de um ponto de vista; C4 - usar mecanismos de coesão; C5 - elaborar uma proposta de intervenção que respeite os direitos humanos.",
+    "fonte": "Cartilha do Participante - Redação no Enem (INEP), adaptado"
+  },
+  {
+    "id": "tese",
+    "topico": "O que é a tese de uma redação",
+    "pergunta_chave": "O que é tese e como escrever uma tese clara na introdução?",
+    "palavras_chave": ["tese", "introducao", "ponto de vista", "opiniao", "argumento central"],
+    "resposta": "A tese é o seu ponto de vista sobre o tema, apresentado na introdução: a ideia que você vai defender e provar nos parágrafos seguintes. Uma boa tese é uma frase clara e específica, não genérica, que já sugere os argumentos que virão. Evite 'isso é um problema sério'; prefira algo como 'a ausência de educação midiática nas escolas contribui para a disseminação de notícias falsas'.",
+    "fonte": "Material de redação ENEM, adaptado"
+  },
+  {
+    "id": "repertorio-sociocultural",
+    "topico": "Repertório sociocultural",
+    "pergunta_chave": "O que é repertório sociocultural e como usar na redação?",
+    "palavras_chave": ["repertorio", "sociocultural", "citacoes", "dados", "referencias", "cultura geral"],
+    "resposta": "Repertório sociocultural é todo conhecimento externo aos textos motivadores usado para sustentar argumentos: dados, citações, filmes, livros, fatos históricos, leis. Para valer pontos na C2, precisa ser 'legítimo' (verdadeiro e pertinente) e 'produtivo' (usado para sustentar o argumento, não só citado à toa). Nunca invente uma citação, dado ou lei que você não tem certeza que existe.",
+    "fonte": "Material de redação ENEM, adaptado"
+  },
+  {
+    "id": "proposta-intervencao",
+    "topico": "Proposta de intervenção",
+    "pergunta_chave": "Como montar uma proposta de intervenção completa?",
+    "palavras_chave": ["proposta", "intervencao", "conclusao", "solucao", "agente", "acao", "meio", "efeito", "detalhamento"],
+    "resposta": "A proposta de intervenção fica na conclusão e tem 5 elementos: agente (quem executa), ação (o que será feito), modo/meio (como), efeito/finalidade (para quê) e detalhamento (aprofunda um dos elementos). Precisa respeitar os direitos humanos e se relacionar ao problema discutido, evitando algo genérico como só 'o governo deveria investir mais em educação'.",
+    "fonte": "Cartilha do Participante - Redação no Enem (INEP), adaptado"
+  },
+  {
+    "id": "coesao-textual",
+    "topico": "Coesão textual e conectivos",
+    "pergunta_chave": "O que é coesão textual e quais conectivos usar?",
+    "palavras_chave": ["coesao", "conectivos", "conjuncoes", "ligacao entre frases", "articuladores"],
+    "resposta": "Coesão é a ligação gramatical entre palavras, frases e parágrafos, feita por conectivos. Exemplos: adição (além disso, ademais), oposição (entretanto, contudo, no entanto), causa/consequência (portanto, dessa forma, por conseguinte), conclusão (em suma, dessa maneira). Varie os conectivos e evite começar todo parágrafo com 'portanto'.",
+    "fonte": "Material de redação ENEM, adaptado"
+  },
+  {
+    "id": "coesao-x-coerencia",
+    "topico": "Diferença entre coesão e coerência",
+    "pergunta_chave": "Qual a diferença entre coesão e coerência em um texto?",
+    "palavras_chave": ["coesao", "coerencia", "diferenca", "logica do texto"],
+    "resposta": "Coesão é a conexão gramatical entre as partes do texto (conectivos, pronomes, sinônimos). Coerência é a lógica das ideias: se fazem sentido juntas, sem contradição, com progressão lógica. Um texto pode estar coeso mas defender ideias contraditórias (incoerente) - por isso as duas precisam caminhar juntas.",
+    "fonte": "Material de redação ENEM, adaptado"
+  },
+  {
+    "id": "paragrafo-padrao",
+    "topico": "Parágrafo padrão (tópico frasal)",
+    "pergunta_chave": "Como escrever um parágrafo de desenvolvimento bem estruturado?",
+    "palavras_chave": ["paragrafo", "topico frasal", "desenvolvimento", "estrutura do paragrafo"],
+    "resposta": "Um parágrafo de desenvolvimento costuma ter: tópico frasal (primeira frase, com a ideia central); desenvolvimento do argumento; repertório sociocultural que o sustenta; e fechamento, retomando a ideia com outras palavras e conectando com a tese. Evite parágrafos muito curtos (menos de 4 linhas) ou muito longos (mais de 10).",
+    "fonte": "Material de redação ENEM, adaptado"
+  },
+  {
+    "id": "fuga-do-tema",
+    "topico": "Fuga ao tema e tangenciamento",
+    "pergunta_chave": "O que é fuga ao tema e o que é tangenciamento na redação?",
+    "palavras_chave": ["fuga do tema", "tangenciamento", "fugir do tema", "tema errado"],
+    "resposta": "Fuga ao tema é quando o texto não discute o tema proposto, tratando de outro assunto - isso zera a redação. Tangenciamento é mais brando: o texto passa perto do tema, mas de forma superficial, sem discutir o recorte pedido; derruba bastante a nota na C2, sem zerar. Para evitar os dois, releia a proposta e a coletânea antes de definir sua tese.",
+    "fonte": "Cartilha do Participante - Redação no Enem (INEP), adaptado"
+  },
+  {
+    "id": "nota-zero",
+    "topico": "Situações que zeram a redação",
+    "pergunta_chave": "O que faz uma redação do ENEM tirar nota zero?",
+    "palavras_chave": ["nota zero", "zerar redacao", "desconsiderada", "fatores eliminatorios"],
+    "resposta": "Zeram a redação: fuga total ao tema, não atender ao tipo dissertativo-argumentativo (ex.: narração ou poema), texto com menos de 7 linhas, cópia integral dos textos motivadores sem elaboração própria, desenho ou forma não escrita, e trechos que desrespeitem os direitos humanos.",
+    "fonte": "Cartilha do Participante - Redação no Enem (INEP), adaptado"
+  },
+  {
+    "id": "interpretacao-proposta",
+    "topico": "Como interpretar a proposta e os textos motivadores",
+    "pergunta_chave": "Como interpretar corretamente a proposta de redação e a coletânea de textos motivadores?",
+    "palavras_chave": ["interpretar proposta", "textos motivadores", "coletanea", "entender o tema"],
+    "resposta": "Leia o título do tema com atenção, pois ele indica o recorte exato a discutir. Leia os textos motivadores não para copiá-los, mas para entender ângulos do problema e coletar pistas de repertório. Antes de escrever, resuma sua interpretação do tema em uma frase; se ela ficar vaga, releia os textos motivadores até conseguir um recorte mais específico.",
+    "fonte": "Material de redação ENEM, adaptado"
+  },
+  {
+    "id": "revisao-de-texto",
+    "topico": "Técnicas de revisão de texto",
+    "pergunta_chave": "Como revisar minha redação antes de passar a limpo ou entregar?",
+    "palavras_chave": ["revisao", "revisar texto", "corrigir redacao", "passar a limpo"],
+    "resposta": "Faça pelo menos duas leituras separadas: uma focada no conteúdo (a tese está clara? os argumentos se conectam? a proposta tem os 5 elementos?) e outra focada na forma (ortografia, concordância, pontuação, repetição de palavras). Ler em voz baixa ajuda a perceber frases confusas. Se possível, deixe o texto 'descansar' antes de revisar.",
+    "fonte": "Material de redação ENEM, adaptado"
+  },
+  {
+    "id": "erros-comuns-redacao",
+    "topico": "Erros comuns que derrubam a nota",
+    "pergunta_chave": "Quais são os erros mais comuns que prejudicam a nota da redação?",
+    "palavras_chave": ["erros comuns", "girias", "oralidade", "copia texto motivador", "cliches"],
+    "resposta": "Erros comuns: usar gírias e marcas de oralidade ('a gente vê que', 'tipo assim'); copiar trechos dos textos motivadores sem reescrever; usar clichês ('desde os primórdios da humanidade'); repetir muito a mesma palavra; fazer proposta de intervenção genérica demais; e não retomar a tese na conclusão.",
+    "fonte": "Material de redação ENEM, adaptado"
+  },
+  {
+    "id": "quantidade-linhas",
+    "topico": "Quantidade de linhas exigida",
+    "pergunta_chave": "Quantas linhas minha redação do ENEM precisa ter?",
+    "palavras_chave": ["linhas", "tamanho da redacao", "minimo", "maximo", "30 linhas"],
+    "resposta": "A folha de redação do ENEM tem 30 linhas. Um texto com menos de 7 linhas é considerado insuficiente e recebe nota zero. Não há mínimo oficial além disso, mas o ideal costuma ficar entre 20 e 30 linhas, para desenvolver bem os 4 parágrafos e o repertório necessário.",
+    "fonte": "Cartilha do Participante - Redação no Enem (INEP), adaptado"
+  },
+  {
+    "id": "cronograma-estudos",
+    "topico": "Como montar um cronograma de estudos",
+    "pergunta_chave": "Como criar um cronograma de estudos eficiente?",
+    "palavras_chave": ["cronograma", "planejamento de estudos", "organizar estudos", "rotina de estudo"],
+    "resposta": "Liste as matérias/temas que precisa estudar e o tempo disponível por semana. Distribua em blocos (ex.: 50 minutos), alternando disciplinas num mesmo dia. Reserve pelo menos um horário fixo por semana só para treinar redação (planejar + escrever + revisar) e outro para revisar o que já foi estudado. Prefira um cronograma realista e sustentável a um perfeito que você abandona em 3 dias.",
+    "fonte": "Boas práticas de organização de estudos, adaptado"
+  },
+  {
+    "id": "tecnica-pomodoro",
+    "topico": "Técnica pomodoro",
+    "pergunta_chave": "Como funciona a técnica pomodoro para estudar com foco?",
+    "palavras_chave": ["pomodoro", "foco", "tecnica de estudo", "tempo de estudo", "concentracao"],
+    "resposta": "A técnica pomodoro consiste em estudar em blocos de 25 minutos de foco total (sem celular), seguidos de 5 minutos de pausa; a cada 4 blocos, uma pausa maior de 15 a 30 minutos. Ajuda a manter a concentração e evita o cansaço de sessões longas sem pausa. Ajuste os tempos (ex.: 50/10) conforme funcionar melhor para você.",
+    "fonte": "Boas práticas de organização de estudos, adaptado"
+  },
+  {
+    "id": "repeticao-espacada",
+    "topico": "Revisão espaçada (repetição espaçada)",
+    "pergunta_chave": "O que é revisão espaçada e como usar para memorizar conteúdo?",
+    "palavras_chave": ["revisao espacada", "repeticao espacada", "memorizacao", "revisar conteudo"],
+    "resposta": "É revisar o mesmo conteúdo em intervalos crescentes (1 dia, 3 dias, 1 semana, 1 mês depois) em vez de revisar tudo de uma vez perto da prova. Fortalece a memória de longo prazo, pois força o cérebro a recuperar a informação antes de esquecê-la. Anote a data em que estudou cada tema e agende as revisões futuras no cronograma.",
+    "fonte": "Boas práticas de organização de estudos, adaptado"
+  },
+  {
+    "id": "banco-de-repertorio",
+    "topico": "Banco de repertório pessoal",
+    "pergunta_chave": "Como organizar um banco de repertório para usar nas redações?",
+    "palavras_chave": ["banco de repertorio", "organizar repertorio", "fichario de repertorio", "anotar repertorio"],
+    "resposta": "É uma lista pessoal (caderno, planilha ou app de notas) com dados, citações, filmes, livros e fatos que podem virar repertório. Organize por tema (educação, meio ambiente, tecnologia, saúde, direitos humanos) e anote a fonte de cada item, para checar se é confiável antes de usar. Revise semanalmente e tente aplicar em pelo menos uma redação de treino.",
+    "fonte": "Boas práticas de organização de estudos, adaptado"
+  }
+]
